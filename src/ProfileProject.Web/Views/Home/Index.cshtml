@@ -1,0 +1,24 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="page-header">
+    <p class="eyebrow">ProfileProject</p>
+    <h1>Home</h1>
+    <p class="lead">The future activity feed will appear here after authentication and connection features are implemented.</p>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-6">
+        <a class="landing-card" asp-area="Profiles" asp-controller="Home" asp-action="Index">
+            <span class="landing-card__label">Profiles</span>
+            <span>Visit the placeholder profile landing page.</span>
+        </a>
+    </div>
+    <div class="col-md-6">
+        <a class="landing-card" asp-area="Institutions" asp-controller="Home" asp-action="Index">
+            <span class="landing-card__label">Institutions</span>
+            <span>Visit the placeholder institution landing page.</span>
+        </a>
+    </div>
+</div>

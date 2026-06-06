@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ProfileProject.DataAccess/ProfileProject.DataAccess.csproj" />
+    <Project Path="src/ProfileProject.Services/ProfileProject.Services.csproj" />
+    <Project Path="src/ProfileProject.Web/ProfileProject.Web.csproj" />
+  </Folder>
+</Solution>
